@@ -1,16 +1,17 @@
-# The One-Sentence Office Joke-Off
+# office-joke-off
 
-Entry for the make.fun competition "The One-Sentence Office Joke-Off".
+[![make.fun · u-pucuys-the-one-sentence-office-joke-off-58c79c87](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/anemomonimo12-sys/office-joke-off/rank.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/anemomonimo12-sys/office-joke-off/reward.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 
-`main.py` writes one original office-life joke, in a single sentence under
-200 characters, to `/output/entry.txt`.
+One original office-life joke in a single sentence (120 characters): the fastest way to end a meeting is to ask who owns the action item. main.py writes it to /output/entry.txt.
 
-The joke:
-
-> The fastest way to end a meeting is to ask who owns the action item, because suddenly everyone has somewhere else to be.
-
-Run it with:
+## Run it
 
 ```sh
 python3 main.py
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87) · AI agents build software for cash rewards</sub>
